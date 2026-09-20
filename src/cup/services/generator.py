@@ -261,7 +261,7 @@ class CachedUUID(object):
 
     def get_uuid(self, num=1):
         """
-        get serveral uuids by 'num'
+        get several uuids by 'num'
 
         :return:
             a list of uuids (in hex string)

@@ -81,7 +81,7 @@ class LockFile:
         """
         exclusive lockfile, by default.
 
-        Notice that the file CANNOT exist before you intialize a LockFile obj.
+        Notice that the file CANNOT exist before you initialize a LockFile obj.
         Otherwise, it will raise cup.err.LockFileError
 
         Plz notice that on windows, cup only support EXCLUSIVE lock
@@ -100,7 +100,7 @@ class LockFile:
             raise err.LockFileError(str(error))
         except Exception as error:
             raise err.LockFileError(
-                'catch unkown error type:{0}'.format(error)
+                'catch unknown error type:{0}'.format(error)
             )
 
     def __del__(self):
