@@ -156,7 +156,7 @@ def getip_byallinterfaces():
             except: #Error case for a disconnected Wi-Fi or trying to test a network with no DHCP
                 pass
     if retip is None:
-        raise ValueError('cannot get the ip throught network interfaces')
+        raise ValueError('cannot get the ip through network interfaces')
     return retip
 
 
@@ -263,7 +263,7 @@ def port_listened(host, port, is_ipv6=False):
     listened = False
     try:
         result = sock.connect_ex((host, port))
-        # 35 means EAGIN
+        # 35 means EAGAIN
         if result == 0 or result == 35:
             listened = True
     # pylint: disable=W0703

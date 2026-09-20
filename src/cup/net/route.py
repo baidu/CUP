@@ -135,7 +135,7 @@ class RouteInfo(object):
         change integer to ip address
 
         :param dec:
-            decimal integer in type fo string
+            decimal integer in type of string
 
         :return: ip address
         """
