@@ -108,16 +108,14 @@ def py_versioncheck(function, version):
         *E.g. version=('2', '7', '0')*
         OS python version should >= 2.7.0
     """
-    ind = 0
     py_version = platform.python_version_tuple()
-    for i in py_version:
-        if int(version(ind)) < int(i):
-            raise cup.err.DecoratorException(
-                'Python version check failed. You expect version >= %s,'
-                'but python-version on this machine:%s' %
-                (version, py_version)
-            )
-        ind += 1
+    minimum_version = tuple(int(part) for part in version)
+    if tuple(int(part) for part in py_version) < minimum_version:
+        raise cup.err.DecoratorException(
+            'Python version check failed. You expect version >= %s,'
+            'but python-version on this machine:%s' %
+            (version, py_version)
+        )
     return function
 
 
